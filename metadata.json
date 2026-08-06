@@ -1,0 +1,6 @@
+{
+  "name": "급식 정보 알리미",
+  "description": "NEIS Open API를 활용한 전국 학교 급식 정보, 식단표, 영양성분 및 알레르기 유발물질 조회 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

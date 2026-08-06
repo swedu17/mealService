@@ -1,0 +1,55 @@
+import { AllergyMeta } from '../types';
+
+export const NEIS_ALLERGIES: AllergyMeta[] = [
+  { code: 1, name: '난류(계란)', emoji: '🥚' },
+  { code: 2, name: '우유', emoji: '🥛' },
+  { code: 3, name: '메밀', emoji: '🌾' },
+  { code: 4, name: '땅콩', emoji: '🥜' },
+  { code: 5, name: '대두(콩)', emoji: '🫘' },
+  { code: 6, name: '밀', emoji: '🍞' },
+  { code: 7, name: '고등어', emoji: '🐟' },
+  { code: 8, name: '게', emoji: '🦀' },
+  { code: 9, name: '새우', emoji: '🦐' },
+  { code: 10, name: '돼지고기', emoji: '🐖' },
+  { code: 11, name: '복숭아', emoji: '🍑' },
+  { code: 12, name: '토마토', emoji: '🍅' },
+  { code: 13, name: '아황산류', emoji: '🧪' },
+  { code: 14, name: '호두', emoji: '🌰' },
+  { code: 15, name: '닭고기', emoji: '🐔' },
+  { code: 16, name: '쇠고기', emoji: '🐂' },
+  { code: 17, name: '오징어', emoji: '🦑' },
+  { code: 18, name: '조개류', emoji: '🦪' },
+  { code: 19, name: '잣', emoji: '🌲' },
+];
+
+export const EDUCATION_OFFICES = [
+  { code: 'C10', name: '부산광역시교육청', location: '부산' },
+  { code: 'B10', name: '서울특별시교육청', location: '서울' },
+  { code: 'J10', name: '경기도교육청', location: '경기' },
+  { code: 'E10', name: '인천광역시교육청', location: '인천' },
+  { code: 'D10', name: '대구광역시교육청', location: '대구' },
+  { code: 'F10', name: '광주광역시교육청', location: '광주' },
+  { code: 'G10', name: '대전광역시교육청', location: '대전' },
+  { code: 'H10', name: '울산광역시교육청', location: '울산' },
+  { code: 'I10', name: '세종특별자치시교육청', location: '세종' },
+  { code: 'K10', name: '강원특별자치도교육청', location: '강원' },
+  { code: 'M10', name: '충청북도교육청', location: '충북' },
+  { code: 'N10', name: '충청남도교육청', location: '충남' },
+  { code: 'P10', name: '전북특별자치도교육청', location: '전북' },
+  { code: 'Q10', name: '전라남도교육청', location: '전남' },
+  { code: 'R10', name: '경상북도교육청', location: '경북' },
+  { code: 'S10', name: '경상남도교육청', location: '경남' },
+  { code: 'T10', name: '제주특별자치도교육청', location: '제주' },
+];
+
+export const DEFAULT_SCHOOL = {
+  ATPT_OFCDC_SC_CODE: 'C10',
+  ATPT_OFCDC_SC_NM: '부산광역시교육청',
+  SD_SCHUL_CODE: '7150150',
+  SCHUL_NM: '성일여자고등학교',
+  SCHUL_KND_SC_NM: '고등학교',
+  LCTN_SC_NM: '부산광역시',
+  ORG_RDNMA: '부산광역시 사하구 다대로 161',
+  ORG_TELNO: '051-206-9092',
+  HMPG_ADRES: 'http://sungil-g.hs.kr',
+};
